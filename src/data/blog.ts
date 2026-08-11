@@ -21,7 +21,7 @@ export const posts: BlogMeta[] = [
       },
       {
         type: 'p',
-        text: "When the offer came to join Imagineering as a Project Management intern in January 2025, I had to sit with it for a second. This is the place that builds the actual attractions and immersive experiences people remember for the rest of their lives, built by engineers, creative directors, architects, and construction managers all working toward one vision that has to be exactly right before it opens to guests. I said yes before I finished reading the offer.",
+        text: "When the offer came to join Imagineering as a Project Management intern in January 2025, I had to sit with it for a second. This is the place that builds the actual attractions and immersive experiences people remember for the rest of their lives, built by engineers, creative directors, architects, and construction managers all working toward one vision that has to be exactly right before it opens to guests.",
       },
       { type: 'h2', text: 'The arc: intern to Associate PM' },
       {
@@ -39,21 +39,33 @@ export const posts: BlogMeta[] = [
       },
       {
         type: 'p',
-        text: "I supported cross-functional teams through budget tracking, schedule management, and milestone coordination, and learned what it looks like when a creative direction shift has downstream effects on a fabrication timeline, and how to flag that early enough to give the team real options instead of a crisis.",
+        text: "Managers changed constantly that first year. Several of mine got promoted or moved to other teams within months of me starting, some more than once. Every transition meant re-earning context with someone new, learning how they liked to be updated, and making sure the actual work never slipped while the reporting line above me kept shifting. Adapting fast stopped being a nice-to-have and became a baseline skill.",
+      },
+      {
+        type: 'p',
+        text: "That first stretch also taught me the parts of project management nobody teaches you until you're the one accountable for them: keeping a live risk register instead of waiting for problems to announce themselves, running a pending issue list so nothing quietly falls through a handoff, writing assumptions down instead of leaving them unspoken, and checking budget and contract terms before a decision gets made, not after. Clear, slightly-over communication became the default, not the exception.",
       },
       { type: 'h2', text: 'The transfer: Tokyo Portfolio' },
       {
         type: 'p',
-        text: "In October 2025 I transferred to the Tokyo Portfolio. Fifteen months earlier I'd landed at Narita Airport as a nervous Woven by Toyota intern who barely spoke Japanese. Now I was working on Tokyo Disneyland and Tokyo DisneySea projects, a full-circle moment I didn't see coming. International coordination brought its own demands: time zones, different regulatory frameworks, and communication norms that require more precision than domestic work. Everything I'd learned about cross-cultural communication in Japan (explicit documentation, visual clarity, assuming less shared context) became directly applicable, every day.",
+        text: "In October 2025 I transferred to the Tokyo Portfolio. Fifteen months earlier I'd landed at Narita Airport as a nervous Woven by Toyota intern who barely spoke Japanese. Now I was working on Tokyo Disneyland and Tokyo DisneySea projects, a full-circle moment I didn't see coming. International coordination brought its own demands: time zones, different regulatory frameworks, and communication norms that require more precision than domestic work.",
+      },
+      {
+        type: 'quote',
+        text: "I still can't quite believe I landed at Narita again, this time for Disney's Tokyo work. My time at Woven by Toyota taught me things a classroom never could, like nemawashi (根回し): quietly building consensus with people one-on-one before a decision ever reaches a formal meeting. Understanding that with my Tokyo counterparts made me a better partner to them from day one.",
+      },
+      {
+        type: 'p',
+        text: "Everything I'd learned about cross-cultural communication in Japan (explicit documentation, visual clarity, assuming less shared context) became directly applicable, every day.",
       },
       { type: 'h2', text: 'February 2026: the call' },
       {
         type: 'p',
-        text: "HR confirmed my conversion to full-time Associate Project Manager. I took a real breath, the kind that lasts a few seconds longer than normal, and called my mom.",
+        text: "HR confirmed my conversion to full-time Associate Project Manager. This was my first real full-time job, no more internships to fall back on, no more \"still learning the ropes\" as a built-in excuse. For a while, I felt the classic impostor-syndrome spiral. What got me out of it was simple: doing the work, one deliverable at a time, until the evidence caught up with the title, while continuing to ask questions and learn from my mentors and peers.",
       },
       {
         type: 'callout',
-        text: "I went from a kid who built LEGO sets in Houston to an Associate Project Manager at Walt Disney Imagineering, working on projects for Tokyo Disneyland and DisneySea. My mom always said life connects the dots in reverse. She was right.",
+        text: "Impostor syndrome doesn't wait for a convenient moment to show up. It showed up right when I got the job I'd worked years for. I did the work anyway.",
       },
       { type: 'h2', text: 'What this role has taught me' },
       {
@@ -66,7 +78,7 @@ export const posts: BlogMeta[] = [
       },
       {
         type: 'p',
-        text: "The impossible has a habit of becoming possible if you stay in the room long enough. I plan to keep staying.",
+        text: "The impossible has a habit of becoming possible if you stay in the room long enough.",
       },
     ],
   },
@@ -78,6 +90,7 @@ export const posts: BlogMeta[] = [
     summary:
       'I thought studying abroad in Denmark was my big international chapter. Then Woven by Toyota offered me a Systems Engineering internship in Tokyo, and I learned what resilience actually means.',
     image: '/images/japan_toyotaracing.jpg',
+    imagePosition: 'center 60%',
     content: [
       {
         type: 'p',
@@ -163,7 +176,7 @@ export const posts: BlogMeta[] = [
   },
   {
     slug: 'tesla-eight-months',
-    title: 'Spring & Summer 2023: 8 Months at Tesla',
+    title: 'Winter–Summer 2023: 8 Months at Tesla',
     dateLabel: 'January – August 2023',
     sortDate: '2023-01-09',
     summary:
@@ -254,6 +267,7 @@ export const posts: BlogMeta[] = [
     summary:
       "My very first job as an undergraduate: Teaching Assistant for my favorite course in UT Austin's Department of Information, Risk, and Operations Management. It was the first time I realized I wanted to teach as much as I wanted to build.",
     image: '/images/TAposition.jpg',
+    imagePosition: 'center 35%',
     content: [
       {
         type: 'p',

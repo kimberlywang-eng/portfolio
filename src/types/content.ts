@@ -29,5 +29,9 @@ export interface BlogMeta {
   sortDate: string;
   summary: string;
   image: string;
+  // CSS object-position for the hero photo, e.g. 'center 30%'. Only needed
+  // when a portrait-orientation source photo gets cropped into the site's
+  // wide banner treatment and the default center crop cuts off the subject.
+  imagePosition?: string;
   content: ContentBlock[];
 }

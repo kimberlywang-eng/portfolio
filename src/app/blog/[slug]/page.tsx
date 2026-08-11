@@ -46,6 +46,7 @@ export default function BlogDetailPage({ params }: { params: { slug: string } })
             fill
             sizes="(max-width: 768px) 100vw, 1152px"
             className="object-cover"
+            style={{ objectPosition: post.imagePosition ?? 'center' }}
             priority
           />
         </div>

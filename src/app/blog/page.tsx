@@ -35,7 +35,13 @@ export default function BlogPage() {
             data-cursor-hover
           >
             <div className="relative h-56 md:h-full min-h-[220px]">
-              <Image src={featured.image} alt={featured.title} fill className="object-cover" />
+              <Image
+                src={featured.image}
+                alt={featured.title}
+                fill
+                className="object-cover"
+                style={{ objectPosition: featured.imagePosition ?? 'center' }}
+              />
             </div>
             <div className="p-6 md:p-8 flex flex-col justify-center">
               <span className="text-xs text-ink-faint">{featured.dateLabel}</span>
@@ -57,7 +63,13 @@ export default function BlogPage() {
               data-cursor-hover
             >
               <div className="relative h-44 w-full">
-                <Image src={post.image} alt={post.title} fill className="object-cover" />
+                <Image
+                  src={post.image}
+                  alt={post.title}
+                  fill
+                  className="object-cover"
+                  style={{ objectPosition: post.imagePosition ?? 'center' }}
+                />
               </div>
               <div className="p-5 flex flex-col gap-2">
                 <span className="text-xs text-ink-faint">{post.dateLabel}</span>

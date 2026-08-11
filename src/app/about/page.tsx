@@ -16,7 +16,7 @@ const STATS = [
   'Computing Certificate',
   'Los Angeles, CA',
   '9+ countries traveled',
-  'Mercedes AMG Engineering Programme Workshop',
+  'Mercedes-AMG Engineering Programme Workshop',
 ];
 
 export default function AboutPage() {
@@ -24,7 +24,11 @@ export default function AboutPage() {
     <div className="py-16 md:py-24">
       <Reveal>
         <div className="flex flex-col md:flex-row gap-8 items-start mb-14">
-          <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-2xl overflow-hidden border border-border shrink-0">
+          {/* mx-auto on mobile only: flex-col's cross axis is horizontal, so
+              without this the photo sits pinned to the left edge instead of
+              centered once the layout stacks. md:mx-0 keeps the desktop
+              side-by-side layout untouched. */}
+          <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-2xl overflow-hidden border border-border shrink-0 mx-auto md:mx-0">
             <Image
               src="/images/profile-square.jpg"
               alt="Kimberly Wang smiling at Nyhavn in Copenhagen, Denmark"
@@ -65,21 +69,48 @@ export default function AboutPage() {
             Walt Disney Imagineering, where I work on projects for Tokyo Disneyland and Tokyo
             DisneySea.
           </p>
-          <p>If that sounds like a lot of different things, you&apos;re right. That&apos;s the point.</p>
+          <p>If that sounds like a lot of different things, you&apos;re right.</p>
           <p>
-            This website started as a winter-break project after my first coding class. The case
-            studies document how I think through problems; the blog documents how I&apos;ve grown as
-            a person. Together they&apos;re the fullest picture of who I am.
+            This website started as a winter-break project after my first coding class, and it
+            never really stopped. I learn best by applying, not just reading about it, so I wanted
+            a place to document what I was building and figuring out, mostly for myself, but also
+            for anyone else who could use the reminder that the road isn&apos;t a straight line.
+            I&apos;ve been rejected a lot more than I&apos;ve been accepted. This site is the best, full
+            picture of that, not just the highlight reel, and proof that it&apos;s worth trying again
+            anyway.
+          </p>
+          <p>
+            The case studies document how I think through problems; the blog documents how
+            I&apos;ve grown as a person.
           </p>
         </Reveal>
 
         <Reveal>
           <h2>Where it started</h2>
           <p>
-            Growing up in Houston, I was the kid who couldn&apos;t stop taking things apart: LEGO
-            sets, electronics, whatever I could get my hands on. That curiosity turned into
-            building robotics systems in high school and, eventually, choosing engineering as the
-            word for what I&apos;d always been doing.
+            As a kid, honestly, I just wanted to explore and have fun. Camping trips, LEGO sets
+            pulled apart and rebuilt, and one very stubborn stretch spent learning to ride a bike,
+            where I told my dad flatly I couldn&apos;t do it without training wheels. Then one day it
+            just clicked, which saved me more time than I could have known: a few years later I was
+            living in{' '}
+            <Link href="/blog/denmark-study-abroad" className="text-accent underline hover:text-accent/80">
+              Copenhagen, the cycling capital of the world, for a semester abroad
+            </Link>
+            .
+          </p>
+          <p>
+            Closer to home, I spent a lot of weekends at Texas state parks, watching alligators from
+            a safe distance and catching tadpoles by the pond with my hands cupped like a net. All of
+            it came from the same place: a real, stubborn fascination with exploring whatever I
+            didn&apos;t understand yet. That fascination is the root of everything that came after.
+          </p>
+          <p>
+            In high school, that curiosity turned into joining FIRST Robotics, my first real taste
+            of building something with a team under a deadline. It also turned into a running debate
+            with my chemistry teacher about whether coffee was secretly a scam (I&apos;m still not
+            fully convinced I was wrong). Ask almost any chemical engineer why they picked the
+            major, and the honest answer is usually the same: they liked chemistry in high school.
+            I&apos;m no exception.
           </p>
           <p>
             ChemE taught me how to ask the right questions: why does this behave this way, where
@@ -104,6 +135,12 @@ export default function AboutPage() {
         <Reveal>
           <h2>Eight months that redefined everything: Tesla</h2>
           <p>
+            Texas Guadaloop gave me real experience outside my chemical engineering degree, and
+            it&apos;s exactly what I leaned on when I presented my work to my soon-to-be boss in the
+            panel interview for my first-ever internship, at Tesla. I grew faster there than
+            anywhere else so far. They pushed me hard, and I grew to meet it.
+          </p>
+          <p>
             I ended up staying eight months at Gigafactory Texas, first as a Manufacturing
             Engineering co-op, then as a Material Flow Automation Engineering intern after an
             internal transfer. SolidWorks and AutoCAD Plant 3D daily, DEM powder-flow simulations,
@@ -115,10 +152,23 @@ export default function AboutPage() {
         <Reveal>
           <h2>Around the world: Denmark → Tokyo</h2>
           <p>
-            Studying abroad in Denmark junior year felt like the fulfillment of a childhood dream of
-            traveling the world. It was actually just the beginning. The summer after graduation,
-            Woven by Toyota brought me to Tokyo as a Systems Engineering intern, where I went from
-            zero Japanese to presenting engineering work to Toyota executives in under three months.
+            Studying abroad in Copenhagen in spring 2022, junior year, felt like the fulfillment of
+            a childhood dream of traveling the world. Two years later, in summer 2024, Woven by
+            Toyota brought me overseas again, this time to Tokyo, as a Systems Engineering intern.
+          </p>
+          <p>
+            I landed speaking almost no Japanese, working inside a Japanese company&apos;s culture and
+            business norms for the first time. The first few weeks were genuinely hard: constant
+            translation apps, communication that demanded far more explicit documentation than I
+            was used to, and a real learning curve on how decisions actually get made in a Japanese
+            workplace. I pushed through it, and within three months I was presenting engineering
+            work directly to Toyota executives.
+          </p>
+          <p>
+            I didn&apos;t know it then, but that discomfort was preparation. Less than two years
+            later, that same cross-cultural fluency is exactly what let me step into the Tokyo
+            Portfolio at Walt Disney Imagineering and do the job well from day one. One open door,
+            it turns out, can open several more you didn&apos;t see coming.
           </p>
         </Reveal>
 
@@ -137,10 +187,10 @@ export default function AboutPage() {
           <p>
             I&apos;ve TA&apos;d a management information systems course at UT Austin&apos;s McCombs School of
             Business, worked in research labs studying nanocrystals and graphene biosensors, and
-            attended the Mercedes AMG High-Performance Powertrains Engineering Programme Workshop.
+            attended the Mercedes-AMG High-Performance Powertrains Engineering Programme Workshop.
             I&apos;ve traveled to 9+ countries, and I built this website after my first coding class
-            because I wanted to keep learning. The thread through all of it: I believe the
-            impossible is just the possible that hasn&apos;t been tried yet.
+            because I genuinely can&apos;t stop learning things outside a syllabus. None of it was
+            required. All of it is who I am.
           </p>
         </Reveal>
 
