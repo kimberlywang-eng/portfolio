@@ -92,11 +92,11 @@ export default function AboutPage() {
             pulled apart and rebuilt, and one very stubborn stretch spent learning to ride a bike,
             where I told my dad flatly I couldn&apos;t do it without training wheels. Then one day it
             just clicked, which saved me more time than I could have known: a few years later I was
-            living in{' '}
+            living in Copenhagen, the cycling capital of the world, for a Maymester abroad {' '}
             <Link href="/blog/denmark-study-abroad" className="text-accent underline hover:text-accent/80">
-              Copenhagen, the cycling capital of the world, for a semester abroad
+              [click here to read about it]
             </Link>
-            .
+             .
           </p>
           <p>
             Closer to home, I spent a lot of weekends at Texas state parks, watching alligators from
