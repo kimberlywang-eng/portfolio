@@ -1,7 +1,7 @@
 'use client';
 
 import Script from 'next/script';
-import { useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { Play, Zap, Volume2, Footprints } from 'lucide-react';
 
 // TypeScript doesn't know about the <model-viewer> custom element by default.
@@ -30,10 +30,27 @@ const ANIMATIONS = [
   { label: 'Roar', file: '/models/scream_rex_animation.glb', icon: Volume2 },
 ];
 
+// Shown while the model itself is being fetched/parsed, not just the
+// <model-viewer> script. Without this the viewer area is blank for a few
+// seconds on first load (and again on slower connections whenever the
+// animation is switched), which reads as broken rather than loading.
+const LOADING_MESSAGES = ['Feeding the rex…', 'Warming up the jaws…', 'Loading dino…'];
+
 export default function ModelViewerEmbed() {
   const [src, setSrc] = useState(ANIMATIONS[0].file);
   const [active, setActive] = useState(0);
   const [ready, setReady] = useState(false);
+  const [modelLoaded, setModelLoaded] = useState(false);
+  const loadingMessage = useRef(LOADING_MESSAGES[0]);
+
+  // model-viewer fires a native 'load' event on the element once the current
+  // src has actually finished loading. Attach it via a callback ref so it's
+  // wired up as soon as the element exists (right after `ready` flips true).
+  const modelViewerRef = useCallback((node: HTMLElement | null) => {
+    if (node) {
+      node.addEventListener('load', () => setModelLoaded(true));
+    }
+  }, []);
 
   return (
     <div className="card-surface p-5 md:p-6 my-8">
@@ -42,9 +59,10 @@ export default function ModelViewerEmbed() {
         src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"
         onLoad={() => setReady(true)}
       />
-      <div className="rounded-xl overflow-hidden border border-border bg-bg-soft" style={{ height: 420 }}>
+      <div className="relative rounded-xl overflow-hidden border border-border bg-bg-soft" style={{ height: 420 }}>
         {ready ? (
           <model-viewer
+            ref={modelViewerRef}
             src={src}
             alt="Animated T-Rex 3D model"
             camera-orbit="25deg 95deg 16m"
@@ -60,6 +78,12 @@ export default function ModelViewerEmbed() {
             loading viewer…
           </div>
         )}
+        {ready && !modelLoaded && (
+          <div className="absolute inset-0 flex items-center justify-center bg-bg-soft text-ink-faint text-sm font-mono gap-2">
+            <span className="h-2 w-2 rounded-full bg-accent animate-pulse" />
+            {loadingMessage.current}
+          </div>
+        )}
       </div>
       <div className="flex flex-wrap gap-2 mt-4 justify-center">
         {ANIMATIONS.map((a, i) => {
@@ -69,6 +93,10 @@ export default function ModelViewerEmbed() {
               key={a.label}
               data-cursor-hover
               onClick={() => {
+                if (a.file === src) return;
+                loadingMessage.current =
+                  LOADING_MESSAGES[Math.floor(Math.random() * LOADING_MESSAGES.length)];
+                setModelLoaded(false);
                 setSrc(a.file);
                 setActive(i);
               }}
