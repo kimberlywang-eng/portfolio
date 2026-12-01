@@ -5,7 +5,7 @@ import Reveal from '@/components/Reveal';
 export const metadata: Metadata = {
   title: 'Skills',
   description:
-    'Engineering, data, project management, and design skills: from SolidWorks and Python to cross-functional program management at Tesla and Walt Disney Imagineering.',
+    'Engineering, data, program/project management, and design skills: from SolidWorks and Python to budget ownership, risk management, and cross-functional program management at Tesla and Walt Disney Imagineering.',
 };
 
 export default function SkillsPage() {

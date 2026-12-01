@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 import Script from 'next/script';
 import { Analytics } from '@vercel/analytics/react';
+// @ts-ignore Next.js provides CSS-module declarations during normal builds.
 import './globals.css';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
@@ -23,6 +24,11 @@ export const metadata: Metadata = {
   keywords: [
     'Kimberly Wang',
     'project manager',
+    'technical program manager',
+    'program management',
+    'operations',
+    'business analyst',
+    'data analyst',
     'Disney Imagineering',
     'Tesla',
     'engineering',

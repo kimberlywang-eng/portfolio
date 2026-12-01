@@ -72,20 +72,37 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    category: 'Project & Program Management',
+    category: 'Program, Project & Operations Management',
     icon: 'ListChecks',
     skills: [
       {
         name: 'Cross-functional coordination',
-        evidence: [{ type: 'blog', slug: 'disney-imagineering' }],
+        evidence: [
+          { type: 'blog', slug: 'disney-imagineering' },
+          { type: 'project', slug: 'lateral-suspension' },
+        ],
       },
       {
-        name: 'Budget management ($33K raised)',
-        evidence: [{ type: 'blog', slug: 'president-texas-guadaloop' }],
+        name: 'Budget management ($33K raised, $4.3K assembly tracked to the dollar)',
+        evidence: [
+          { type: 'blog', slug: 'president-texas-guadaloop' },
+          { type: 'project', slug: 'lateral-suspension' },
+        ],
       },
       {
         name: 'Schedule & milestone tracking',
         evidence: [{ type: 'blog', slug: 'disney-imagineering' }],
+      },
+      {
+        name: 'Risk identification & mitigation (risk registers, pending-issue lists)',
+        evidence: [{ type: 'blog', slug: 'disney-imagineering' }],
+      },
+      {
+        name: 'Process documentation & handoff (part numbering, BOMs, no unstated assumptions)',
+        evidence: [
+          { type: 'project', slug: 'lateral-suspension' },
+          { type: 'blog', slug: 'disney-imagineering' },
+        ],
       },
       {
         name: 'Executive & stakeholder presentations',
@@ -93,6 +110,10 @@ export const skillGroups: SkillGroup[] = [
           { type: 'blog', slug: 'president-texas-guadaloop' },
           { type: 'blog', slug: 'woven-by-toyota-tokyo' },
         ],
+      },
+      {
+        name: 'Data-driven reporting & decision support',
+        evidence: [{ type: 'project', slug: 'covid-data-analysis' }],
       },
     ],
   },

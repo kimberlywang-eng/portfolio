@@ -5,9 +5,9 @@ export const projects: ProjectMeta[] = [
     slug: 'f1-car',
     title: 'Formula 1 Chassis: CAD from a Blank Canvas',
     category: 'Engineering',
-    tags: ['SolidWorks', 'CAD', 'Aerodynamics'],
+    tags: ['SolidWorks', 'CAD', 'Aerodynamics', 'Requirements Research'],
     summary:
-      'Full-scale SolidWorks chassis design for a 2021-spec F1 car, built from hand sketches through to a finished assembly, including drag-minimization math and a homage I-beam.',
+      'Full-scale SolidWorks chassis design for a 2021-spec F1 car, built from hand sketches through to a finished assembly: researching and defending plausible engineering constraints where no public spec existed, then modeling to them.',
     date: 'Dec 2021 – Oct 2022',
     image: '/images/f1_chassisfront.png',
     links: [{ label: 'Overview render', href: '/images/f1_chassis_genshape.png' }],
@@ -52,9 +52,9 @@ export const projects: ProjectMeta[] = [
     slug: 'lateral-suspension',
     title: 'Lateral Suspension System: Texas Guadaloop Hyperloop Pod',
     category: 'Engineering',
-    tags: ['SolidWorks', 'FEA', 'BOM', 'Manufacturing'],
+    tags: ['SolidWorks', 'FEA', 'BOM', 'Manufacturing', 'Budget Management', 'Cross-functional Coordination'],
     summary:
-      'Designed and manufactured the lateral suspension subsystem for a competition hyperloop pod, from air-shock concept through a $4,287 manufactured assembly with a full bill of materials.',
+      'Designed and manufactured the lateral suspension subsystem for a competition hyperloop pod, from air-shock concept through a $4,287 manufactured assembly with a full bill of materials, kept in sync with every other subsystem through regular cross-team integration meetings.',
     date: 'Fall 2021 – Spring 2022',
     image: '/images/suspension2_cadfront.jpg',
     content: [
@@ -206,9 +206,9 @@ export const projects: ProjectMeta[] = [
     slug: 'covid-data-analysis',
     title: 'COVID-19 Data Analysis: Pandas & Kaggle',
     category: 'Data',
-    tags: ['Python', 'Pandas', 'Kaggle', 'Data Visualization'],
+    tags: ['Python', 'Pandas', 'Kaggle', 'Data Analysis', 'Data Visualization'],
     summary:
-      'Self-taught Pandas project analyzing a public COVID-19 dataset: cleaning, indexing, and visualizing the relationship between pre-existing health conditions and case counts.',
+      'Self-taught data analysis project on a public COVID-19 dataset: cleaning, indexing, and visualizing the relationship between pre-existing health conditions and case counts to find a reportable, decision-ready answer.',
     date: '2023',
     image: '/images/finaldata_covidcsv.png',
     links: [
@@ -292,9 +292,9 @@ export const projects: ProjectMeta[] = [
     slug: 'vima',
     title: 'Vima: Study Space Finder (Hackathon, Best Education Hack)',
     category: 'Software',
-    tags: ['React Native', 'Hackathon', 'Mobile'],
+    tags: ['React Native', 'Hackathon', 'Mobile', 'Scope & Delegation'],
     summary:
-      'A React Native app to help students find open study spaces, built in 24 hours for my first hackathon. Won Best Education Hack.',
+      'A React Native app to help students find open study spaces, scoped and delegated across a small team to ship in 24 hours for my first hackathon. Won Best Education Hack.',
     date: 'Feb 2022',
     image: '/images/vima_logo.png',
     links: [
@@ -342,9 +342,9 @@ export const projects: ProjectMeta[] = [
     slug: 'portfolio-website',
     title: 'This Portfolio: Built, Then Rebuilt',
     category: 'Software',
-    tags: ['Next.js', 'TypeScript', 'Tailwind', 'HTML/CSS'],
+    tags: ['Next.js', 'TypeScript', 'Tailwind', 'HTML/CSS', 'Product Ownership'],
     summary:
-      "The site you're on. Started as a winter-break HTML project after my first coding class; rebuilt in 2026 as a Next.js app with a dark, interactive, recruiter-facing design.",
+      "The site you're on. Started as a winter-break HTML project after my first coding class; scoped, rebuilt, and shipped solo in 2026 as a Next.js app with a dark, interactive, recruiter-facing design.",
     date: 'Winter 2022 – present',
     image: '/images/websiteCode.jpg',
     content: [

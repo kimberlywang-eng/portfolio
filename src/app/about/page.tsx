@@ -8,7 +8,7 @@ import { site } from '@/data/site';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    "Kimberly Wang: UT Austin BS ChemE (Honors), Computing Certificate. Associate Project Manager at Walt Disney Imagineering. Former 2x Tesla intern, Woven by Toyota intern, Texas Guadaloop president.",
+    "Kimberly Wang: technical program/project manager with a UT Austin BS ChemE (Honors) and Computing Certificate. Associate Project Manager at Walt Disney Imagineering. Former 2x Tesla intern, Woven by Toyota intern, Texas Guadaloop president.",
 };
 
 const STATS = [
