@@ -90,7 +90,7 @@ export const posts: BlogMeta[] = [
     summary:
       'I thought studying abroad in Denmark was my big international chapter. Then Woven by Toyota offered me a Systems Engineering internship in Tokyo, and I learned what resilience actually means.',
     image: '/images/japan_toyotaracing.jpg',
-    imagePosition: 'center 38%',
+    imagePosition: 'center 55%',
     content: [
       {
         type: 'p',
